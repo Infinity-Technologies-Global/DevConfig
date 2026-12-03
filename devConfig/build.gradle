@@ -10,6 +10,7 @@ android {
 
     defaultConfig {
         minSdk rootProject.ext.min_sdk_version
+        consumerProguardFiles 'consumer-rules.pro'
     }
 
     buildTypes {
@@ -53,7 +54,7 @@ afterEvaluate {
                 from components.release
                 groupId = 'com.github.YOUR_GITHUB_USERNAME' // Tên tài khoản Github của bạn
                 artifactId = 'devConfig'
-                version = '2.1' // Phiên bản bạn muốn publish
+                version = '2.2' // Phiên bản bạn muốn publish
             }
         }
     }
