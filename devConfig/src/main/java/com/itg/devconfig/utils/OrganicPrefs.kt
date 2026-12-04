@@ -19,7 +19,7 @@ import android.content.Context
 internal object OrganicPrefs {
 
     private const val KEY_IS_ORGANIC = "KEY_IS_ORGANIC"
-    private const val DEFAULT_IS_ORGANIC = false
+    private const val DEFAULT_IS_ORGANIC = true
 
     private val PREF_NAMES = listOf(
         "nkh_ad_pref",
